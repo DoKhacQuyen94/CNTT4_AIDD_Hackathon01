@@ -3,7 +3,7 @@
 - **Mã đề:** 01
 - **Họ và tên:** Đỗ Khắc QUyền
 - **Lớp:** CNTT4
-- **Link repository GitHub:** (Điền link repo GitHub cá nhân)
+- **Link repository GitHub:** https://github.com/DoKhacQuyen94/CNTT4_AIDD_Hackathon01
 - **Hệ điều hành:** Windows
 - **Phiên bản Java, Gradle, Node:** Java 25.0.5.1 (toolchain Java 17), Gradle 9.2.0, Node.js v22.23.5 / npm 10.9.9
 
